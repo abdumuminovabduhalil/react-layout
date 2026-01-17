@@ -1,0 +1,10 @@
+.content {
+  flex: 1;
+  height: 320px;
+  background: #00f5c8; /* мятный */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 22px;
+}

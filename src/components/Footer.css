@@ -1,0 +1,9 @@
+.footer {
+  height: 70px;
+  background: #4aa3c8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 20px;
+}

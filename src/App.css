@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: 900px;
+  max-width: 100%;
+  margin: 16px auto;
+  border: 2px solid #ddd;
+}
+
+/* ряд: контент + сайдбар */
+.mainRow {
+  display: flex;
+  width: 100%;
+}

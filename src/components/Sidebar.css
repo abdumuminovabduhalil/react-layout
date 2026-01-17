@@ -1,0 +1,11 @@
+.sidebar {
+  width: 170px;
+  height: 320px;
+  background: #6a6a00; /* болотный */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 20px;
+  text-align: center;
+}

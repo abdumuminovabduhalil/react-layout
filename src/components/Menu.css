@@ -1,0 +1,9 @@
+.menu {
+  height: 60px;
+  background: #ffeb00; /* желтый */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+}

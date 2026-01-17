@@ -1,0 +1,18 @@
+.sectionsRow {
+  display: flex;
+  width: 100%;
+}
+
+.sec {
+  flex: 1;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.sec1 { background: #0033ff; color: #111; }
+.sec2 { background: #666666; color: #111; }
+.sec3 { background: #caa0d8; color: #111; }
